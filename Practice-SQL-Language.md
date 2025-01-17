@@ -1,6 +1,7 @@
 25-01-17
 
 <details><summary>Create Table and Set Constraint</summary>
+
 ```sqlite
 -- Data Definition Language (DDL)
 /*
