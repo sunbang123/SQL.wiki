@@ -1,1 +1,1 @@
-- [Practice SQL Language](https://github.com/sunbang123/SQL/wiki/Practice-SQL-Language)
+- [Practice SQL](https://github.com/sunbang123/SQL/wiki/Practice-SQL)
