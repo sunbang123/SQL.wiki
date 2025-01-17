@@ -1,1 +1,1 @@
-Welcome to the SQL wiki!
+- [Practice SQL Language](https://github.com/sunbang123/SQL/wiki/Practice-SQL-Language)
